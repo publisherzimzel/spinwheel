@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Fun Spinning Wheel</title>
+  <meta name="description" content="Privacy policy for the Fun Spinning Wheel. We do not collect personal data as the site runs fully client-side.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="canonical" href="/privacy.html">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="brand"><a class="logo" href="/">🎡 Fun Spinning Wheel</a></div>
+      <nav class="top-nav"><a href="/faq.html">FAQs</a><a href="/privacy.html">Privacy</a></nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <article class="wheel-section" style="margin-top:18px">
+      <h1>Privacy Policy</h1>
+      <p>Last updated: <span id="date"></span></p>
+      <p>This website is a 100% client-side application. It runs in your browser and does not use a backend or database.</p>
+      <h2>Data Collection</h2>
+      <p>We do not collect, store, or process personal data. There are no cookies or tracking beacons.</p>
+      <h2>User-Provided Content</h2>
+      <p>Any labels or inputs you enter are processed locally in your browser memory and are not transmitted.</p>
+      <h2>Third-Party Ads</h2>
+      <p>Ad placeholders are provided for demonstration. If you add real ads when hosting, review the ad network’s policies and update this policy accordingly.</p>
+      <h2>Contact</h2>
+      <p>For questions about this policy, contact the site owner where you host this page.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <nav class="footer-nav container"><a href="/">Home</a><a href="/faq.html">FAQs</a><a href="/privacy.html">Privacy</a></nav>
+    <p class="legal container">© <span id="year"></span> Fun Spinning Wheel.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('date').textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
+
+

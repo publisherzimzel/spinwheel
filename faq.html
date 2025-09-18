@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQs - Fun Spinning Wheel</title>
+  <meta name="description" content="Frequently asked questions about the Fun Spinning Wheel, fairness, how it works, and usage tips.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="canonical" href="/faq.html">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="brand"><a class="logo" href="/">🎡 Fun Spinning Wheel</a></div>
+      <nav class="top-nav"><a href="/faq.html">FAQs</a><a href="/privacy.html">Privacy</a></nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <article class="wheel-section" style="margin-top:18px">
+      <h1>Frequently Asked Questions</h1>
+      <section>
+        <h2>How does the wheel work?</h2>
+        <p>The wheel is drawn on a HTML Canvas and spun with an easing animation. A random target angle is chosen for each spin, and the segment at the pointer when the spin ends is the result.</p>
+      </section>
+      <section>
+        <h2>Is it fair/random?</h2>
+        <p>Yes. The selection uses the built-in cryptographically insecure pseudo-random generator provided by your browser (<code>Math.random()</code>). For casual use this is sufficiently random. No weighting or bias is applied.</p>
+      </section>
+      <section>
+        <h2>Do you collect data?</h2>
+        <p>No. This site runs 100% client-side in your browser. We do not collect, store, or transmit personal data.</p>
+      </section>
+      <section>
+        <h2>Can I customize labels?</h2>
+        <p>Yes. Use the “Customize labels” area on the homepage to enter one label per line. Your changes are not saved between visits by design.</p>
+      </section>
+      <section>
+        <h2>Does it work on mobile?</h2>
+        <p>Yes. The layout is responsive and touch friendly.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <nav class="footer-nav container"><a href="/">Home</a><a href="/faq.html">FAQs</a><a href="/privacy.html">Privacy</a></nav>
+    <p class="legal container">© <span id="year"></span> Fun Spinning Wheel.</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>
+
+

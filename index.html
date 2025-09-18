@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fun Spinning Wheel - Spin to Win Prizes, Tasks, and More!</title>
+    <meta name="description" content="Spin a colorful wheel for random prizes, challenges, or emojis. 100% client‑side, fast, and fun. Includes dice, coin flip, and RNG mini-tools.">
+    <meta name="keywords" content="spinning wheel, spin the wheel, random picker, confetti, dice, coin flip, random number generator, fun games, raffle, picker wheel">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Fun Spinning Wheel">
+    <meta property="og:description" content="Spin a colorful wheel and celebrate with confetti! Includes coin flip, dice, and RNG.">
+    <meta property="og:url" content="/">
+    <meta property="og:image" content="/og-image.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fun Spinning Wheel">
+    <meta name="twitter:description" content="Spin a colorful wheel and celebrate with confetti! Includes coin flip, dice, and RNG.">
+    <meta name="twitter:image" content="/og-image.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="canonical" href="/">
+
+    <meta name="theme-color" content="#7c4dff">
+</head>
+<body>
+    <header class="site-header" role="banner" aria-label="Top banner and navigation">
+        <div class="container">
+            <div class="brand">
+                <a href="/" class="logo" aria-label="Fun Spinning Wheel home">🎡 Fun Spinning Wheel</a>
+            </div>
+            <nav class="top-nav" aria-label="Primary">
+                <a href="/faq.html">FAQs</a>
+                <a href="/privacy.html">Privacy</a>
+            </nav>
+        </div>
+        <div class="ad ad-top" aria-label="Top banner ad placeholder" role="complementary">
+            <div class="ad-placeholder">Top Banner Ad</div>
+        </div>
+    </header>
+
+    <main id="main" class="layout container" role="main">
+        <section class="wheel-section" aria-labelledby="wheel-heading">
+            <h1 id="wheel-heading">Spin the Wheel!</h1>
+            <p class="subtitle">Add your own labels, tap spin, and celebrate with confetti 🎉</p>
+
+            <div class="wheel-wrapper">
+                <canvas id="wheelCanvas" width="360" height="360" aria-label="Prize wheel" role="img"></canvas>
+                <button id="spinButton" class="primary-btn" aria-label="Spin the wheel">Spin</button>
+                <div id="result" class="result" role="status" aria-live="polite"></div>
+            </div>
+
+            <details class="customize" aria-label="Customize wheel labels">
+                <summary>Customize labels</summary>
+                <div class="customize-grid">
+                    <label for="labelsInput">One label per line (emojis allowed):</label>
+                    <textarea id="labelsInput" rows="6">🎁 Prize
+⭐ Bonus
+😂 Tell a joke
+☕ Coffee break
+🕺 Dance 10s
+🍫 Chocolate
+🎵 Sing a tune
+💡 Fun fact
+🎉 Free spin</textarea>
+                    <div class="customize-actions">
+                        <button id="applyLabels" class="secondary-btn">Apply</button>
+                        <button id="resetLabels" class="ghost-btn">Reset</button>
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <aside class="sidebar" aria-labelledby="sponsored-heading">
+            <h2 id="sponsored-heading">Sponsored</h2>
+            <div class="ad ad-side" aria-label="Sidebar sponsored ad placeholder" role="complementary">
+                <div class="ad-placeholder">Sidebar Sponsored Ad</div>
+            </div>
+
+            <section class="mini-tools" aria-labelledby="tools-heading">
+                <h2 id="tools-heading">Mini Tools</h2>
+
+                <div class="tool" id="coinTool" aria-labelledby="coin-heading">
+                    <h3 id="coin-heading">Coin Flip</h3>
+                    <button id="flipCoin" class="secondary-btn">Flip Coin</button>
+                    <div id="coinResult" class="tool-result" role="status" aria-live="polite"></div>
+                </div>
+
+                <div class="tool" id="diceTool" aria-labelledby="dice-heading">
+                    <h3 id="dice-heading">Dice Roller</h3>
+                    <button id="rollDice" class="secondary-btn">Roll d6</button>
+                    <div id="diceResult" class="tool-result" role="status" aria-live="polite"></div>
+                </div>
+
+                <div class="tool" id="rngTool" aria-labelledby="rng-heading">
+                    <h3 id="rng-heading">Random Number</h3>
+                    <div class="rng-inputs">
+                        <label>Min <input id="rngMin" type="number" value="1" aria-label="Minimum number"></label>
+                        <label>Max <input id="rngMax" type="number" value="100" aria-label="Maximum number"></label>
+                    </div>
+                    <button id="genRng" class="secondary-btn">Generate</button>
+                    <div id="rngResult" class="tool-result" role="status" aria-live="polite"></div>
+                </div>
+            </section>
+        </aside>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="ad ad-bottom" aria-label="Bottom banner ad placeholder" role="complementary">
+            <div class="ad-placeholder">Bottom Banner Ad</div>
+        </div>
+        <nav class="footer-nav container" aria-label="Footer">
+            <a href="/">Home</a>
+            <a href="/faq.html">FAQs</a>
+            <a href="/privacy.html">Privacy</a>
+        </nav>
+        <p class="legal container">© <span id="year"></span> Fun Spinning Wheel. No personal data collected.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
+
+
